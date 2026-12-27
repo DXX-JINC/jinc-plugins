@@ -2,11 +2,28 @@
   "schemaVersion": 1,
   "panel": {
     "id": "PluginPanel",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "platform": "win-x64",
-    "url": "https://github.com/DXX-JINC/jinc-plugin-panel/releases/download/v0.2.1/PluginPanel-0.2.1.jincplugin",
-    "sha256": "7B9EC1B7B21D9FC84923EFAC0D51B50BE016DBE322E1D3B6BB76345B2D12A9B9",
-    "size": 26766
+    "url": "https://github.com/DXX-JINC/jinc-plugin-panel/releases/download/v0.2.2/PluginPanel-0.2.2.jincplugin",
+    "size": 53902,
+    "sha256": "94FF0F0558E2E43656E3B7EE2BC229A61223D2CC22C3AD08B1067D3F60AAE11F"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "id": "WishWall",
+      "version": "0.2.2",
+      "platform": "win-x64",
+      "url": "https://github.com/DXX-JINC/jinc-plugins/releases/download/v0.2.2/WishWall-0.2.2.jincplugin",
+      "size": 25742,
+      "sha256": "04FF44CBF3B6855BE099822F1C202B1F4C4891D11F06CC903579B58218E3DD85"
+    },
+    {
+      "id": "Battery",
+      "version": "0.2.2",
+      "platform": "win-x64",
+      "url": "https://github.com/DXX-JINC/jinc-plugins/releases/download/v0.2.2/Battery-0.2.2.jincplugin",
+      "size": 689733,
+      "sha256": "6E209990BCD590AC8E46B52B66165E9884B77C5BC7A90A7C209729201033D908"
+    }
+  ]
 }

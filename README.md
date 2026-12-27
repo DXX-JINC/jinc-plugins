@@ -6,11 +6,13 @@
 
 | 组件 | 版本 | 安装入口 |
 | --- | --- | --- |
-| [jinc 插件面板](https://github.com/DXX-JINC/jinc-plugin-panel/releases/tag/v0.2.1) | 0.2.1 | 设置 → 插件 → 更新面板 |
+| [jinc 插件面板](https://github.com/DXX-JINC/jinc-plugin-panel/releases/tag/v0.2.2) | 0.2.2 | 设置 → 插件 → 更新面板 |
+| [Jinc Battery](https://github.com/DXX-JINC/jinc-plugins/releases/tag/v0.2.2) | 0.2.2 | 插件市场或本地安装 |
+| [插件许愿墙](https://github.com/DXX-JINC/jinc-plugins/releases/tag/v0.2.2) | 0.2.2 | 插件市场或本地安装 |
 
-需要 Windows x64 和带“更新面板”入口的 jinc 桌面。下载发行页的 PluginPanel-0.2.1.jincplugin，无需解压。需要回退时选择“恢复内置版”。普通插件请使用“安装本地插件”或“本地更新”。
+需要 Windows x64 和带“更新面板”入口的 jinc 桌面。下载发行页的 PluginPanel-0.2.2.jincplugin，无需解压。需要回退时选择“恢复内置版”。普通插件请使用“安装本地插件”或“本地更新”。
 
-当前目录只收录已公开并验证的下载文件。插件面板 0.2.1 尚未自动读取此目录。Jinc Battery 和许愿墙暂未在本仓库发布。
+旧版面板用户请先手动更新面板，再打开插件市场检查更新。自动更新可按需开启。电量插件包内含 Octans 2.1.31 对应源码及许可，许愿墙源码见同一发行页的 WishWall-0.2.2-source.zip。
 
 ## 插件许愿墙
 
@@ -21,3 +23,4 @@
 ## 致谢与来源
 
 感谢 [Vitro Desktop](https://github.com/shiyi-0x7f/vitro-desktop)、[Atrium Desktop](https://github.com/wynter-yaxley/atrium-desktop)、[Octans](https://github.com/s0ng1v/Octans) 和 [AirFlash](https://github.com/Ding-Kyoma/AirFlash) 的开发者及贡献者。Jinc Battery 基于 Octans 适配，AirFlash 仍在接入计划中。各项目保留原许可证与版权声明。面板源码及许可见 [jinc-plugin-panel](https://github.com/DXX-JINC/jinc-plugin-panel)。
+
