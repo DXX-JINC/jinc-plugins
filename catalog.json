@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "panel": {
     "id": "PluginPanel",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "platform": "win-x64",
-    "url": "https://github.com/DXX-JINC/jinc-plugin-panel/releases/download/v0.2.2/PluginPanel-0.2.2.jincplugin",
-    "size": 53902,
-    "sha256": "94FF0F0558E2E43656E3B7EE2BC229A61223D2CC22C3AD08B1067D3F60AAE11F"
+    "url": "https://github.com/DXX-JINC/jinc-plugin-panel/releases/download/v0.2.3/PluginPanel-0.2.3.jincplugin",
+    "size": 55438,
+    "sha256": "A3956060BB63C90BD9C6683F9F664BD73B84DAEFDA7CCB467E88E6E3CD27450D"
   },
   "plugins": [
     {
