@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "panel": {
+    "id": "PluginPanel",
+    "version": "0.2.1",
+    "platform": "win-x64",
+    "url": "https://github.com/DXX-JINC/jinc-plugin-panel/releases/download/v0.2.1/PluginPanel-0.2.1.jincplugin",
+    "sha256": "7B9EC1B7B21D9FC84923EFAC0D51B50BE016DBE322E1D3B6BB76345B2D12A9B9",
+    "size": 26766
+  },
+  "plugins": []
+}
